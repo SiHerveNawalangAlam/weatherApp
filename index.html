@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.boxicons.com/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="search">
+        <input type="text" placeholder="Enter city name" />
+        <button><i class="bx bx-search"></i></button>
+      </div>
+      
+      <div class="loading">Loading weather data...</div>
+      
+      <div class="weather">
+        <img src="https://cdn-icons-png.flaticon.com/512/1779/1779940.png" alt="weather condition" />
+        <h1 class="temp">22°c</h1>
+        <h2 class="city">New York</h2>
+        
+        <div class="weather-details">
+          <div class="col">
+            <i class='bx bx-water'></i>
+            <div>
+              <p class="humidity">76%</p>
+              <p>Humidity</p>
+            </div>
+          </div>
+          <div class="col">
+            <i class='bx bx-wind'></i>
+            <div>
+              <p class="wind">5 km/h</p>
+              <p>Wind Speed</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="error">
+        <p>City not found. Please try again.</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
